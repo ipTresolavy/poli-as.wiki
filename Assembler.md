@@ -18,6 +18,6 @@ The assembler here described is a two-pass assembler, in the sense that it produ
 
 1. The `Tokenizer` takes the lines of text from the Reader and breaks them down into individual tokens. These tokens represent the smallest units of meaning in the assembly language, such as instructions, registers, or labels;
 2. The `Symbolizer` performs the first pass of the two-pass assembly process. During this phase, it scans through the tokens and builds a symbol table, which maps labels and other symbolic names to their corresponding memory addresses. It also handles directives that change the current section of the code (e.g., .text, .data) and updates the current address based on the size of the instructions and data;
-3. Finally, the actual assembler executes the second pass. During this pass, it uses the symbol table to resolve addresses and translates the assembly code into machine code, producing the final relocatable ELF file.
+3. Finally, the actual `Assembler` executes the second pass. During this pass, it uses the symbol table to resolve addresses and translates the assembly code into machine code, producing the final relocatable ELF file.
 
 These steps will be explained in more detail in the subsequent sections.
