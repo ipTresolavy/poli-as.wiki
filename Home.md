@@ -6,3 +6,7 @@ Most of the documentation was based on the following sources:
 
 1. TULLY, David Salomon. Assemblers and Loaders. Cambridge: Cambridge University Press, 1990.
 2. [INTERNATIONAL STANDARD. ISA A64 A PROFILE. 2022.](https://developer.arm.com/documentation/ddi0602/latest/)
+
+## Poli Assembler
+
+As a side note, Poli stands for Escola Politécnica (Polytechnic School), the Engineering School the authors of this assembler studied at ;) 
