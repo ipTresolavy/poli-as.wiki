@@ -1,0 +1,9 @@
+A Tokenizer is a fundamental component in many compilers and assemblers. Its primary role is to break down the input source code into smaller units called tokens. Tokens are the basic elements of a programming language's syntax, such as keywords, operators, identifiers, and literals. By converting the raw text into a sequence of tokens, the Tokenizer enables subsequent stages of the assembler to understand and process the code.
+
+In the Poli Assembler, the `Tokenizer` is responsible for converting each line of the input assembly code into a series of tokens. These tokens are then used by other components of the assembler to perform tasks such as symbol resolution and code generation.
+
+The `Tokenizer` operates by reading each line of text from the input. It then processes this line by splitting it into smaller segments based on a set of predefined patterns, such as registers, numbers, and assembler directives. These segments, referred to as literals in the code, are then converted into corresponding tokens through a series of checks and pattern matches.
+
+For instance, if a literal matches the pattern for a register, such as "r0" or "sp", the `Tokenizer` will create a `Token::REGISTER` to represent it. If the literal starts with a "#" character, it may be recognized as an immediate value, and a corresponding `Token::IMMEDIATE` is generated. The `Tokenizer` also handles more complex constructs like labels, instructions, and directives, ensuring that each is correctly identified and tokenized.
+
+In the end, the tokens generated will be used by the assembler to process the assembly code in a structured and systematic manner, paving the way for the subsequent phases of symbolization and code generation.
