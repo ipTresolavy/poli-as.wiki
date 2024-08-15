@@ -1,4 +1,4 @@
-In this wiki, you can find documentation about how the assembler works. The documentation is written from a high level perspective, so low level implementation details are not discussed. There are also brief conceptual introductions about topics that need to be known for the correct understanding of the assembler.
+In this wiki, you can find documentation about how the assembler works. The documentation is written from a high level perspective, so low level implementation details are not thoroughly discussed. There are also brief conceptual introductions about topics that need to be known for the correct understanding of the assembler.
 
 Most of the documentation was based on the following sources:
 
